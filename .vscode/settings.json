@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        ".fantomasignore": "ignore",
+        "fibersapi.h": "c",
+        "winbase.h": "c"
+    }
+}
